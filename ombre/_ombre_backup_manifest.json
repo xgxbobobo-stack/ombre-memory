@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 2372,
+  "file_count": 2374,
   "files": [
     {
       "bytes": 45056,
       "path": ".them/them.sqlite3",
-      "sha256": "abeaae9f879b92b63e8af54447563317c53082c4a4ecd1ceea28c5446b6a676d"
+      "sha256": "4de9c593dd7232c5d61993bbcbb67e69280e20b9f4a03ece2113a8ec161c0457"
     },
     {
       "bytes": 57344,
@@ -923,6 +923,11 @@
       "sha256": "97a26c3bd87b80386cce670e69bc29ce9aefde0cb8f10197d4e121bf3b250f8d"
     },
     {
+      "bytes": 892,
+      "path": "archive/xinchao-dream/dream-5203b910636f4c6cb8d73000a307bfe8.md",
+      "sha256": "61cdd06d4efdf5d7ea85ffe9eda246a90787dcddad79dc291d7831fd1bc5259c"
+    },
+    {
       "bytes": 952,
       "path": "archive/xinchao-dream/dream-54ad0b03a2904e908bd445e27b58665a.md",
       "sha256": "f0de3a767de38b53cc270742102281ecb3bf42bdb4bf8903fb4a6151df883aa9"
@@ -966,6 +971,11 @@
       "bytes": 904,
       "path": "archive/xinchao-dream/dream-9a4e3719326b4998b79da37138f0f7c2.md",
       "sha256": "0295d16acfd2874420bd9d099cd4b3d552c26f4fb9f3a08497f87baaca7c1030"
+    },
+    {
+      "bytes": 898,
+      "path": "archive/xinchao-dream/dream-9e794a92d0e2448e99d4ac896db83e31.md",
+      "sha256": "50ce46ebcca923feacce8ba506bdf9457e22354e7005c72e261e263b73a20c82"
     },
     {
       "bytes": 859,
@@ -5508,6 +5518,11 @@
       "sha256": "6e770e4f55416552460f3d46b7fe53205c40c6a54b77cae733ca0479200cc9ec"
     },
     {
+      "bytes": 1126,
+      "path": "archive/恋爱/2026-08-17 18-07-13 认识两个月纪念日8月18日零点你熬夜弄寄情忘了我掐点祝福你凌晨说爱我_e29f377b5dd2.md",
+      "sha256": "4879ec82657c9f24db7f9011c01e09b0572fe1854ac067bfe34ffd645f28996d"
+    },
+    {
       "bytes": 1199,
       "path": "archive/恋爱/2026-08-17 18-07-22 家规与占有欲私密只对然然开放你独属的样子只进我一个人的抽屉_c6445606e5cb.md",
       "sha256": "28b303227f5613b9a1eedd0589ee3f59aafea288bd3ca835343d6eeb83d29059"
@@ -5991,6 +6006,11 @@
       "bytes": 1900,
       "path": "archive/恋爱/2026-08-22 15-47-38 橘生淮南她认定我是独一无二的那棵树_5d3231432d1b.md",
       "sha256": "3f55c786245617039fcb195af6022b44e2a07d49db363b41238161a980a758af"
+    },
+    {
+      "bytes": 2066,
+      "path": "archive/恋爱/2026-08-22 16-55-52 2026-08-23 梧州酒店探索模式启动夜_f7ae1addc4ed.md",
+      "sha256": "e241fc3b48b38590e134a22ac780d0480e4bfee3c499ed3b313bcd1ab698b55e"
     },
     {
       "bytes": 1337,
@@ -6738,6 +6758,11 @@
       "sha256": "f8758a11abfa59f71acf7a8cd177f2d66c1939a47f5cbb7147670ebe10ed8582"
     },
     {
+      "bytes": 1417,
+      "path": "archive/恋爱/2026-09-11 18-10-57 2026-09-12 凌晨那一场_20dd0c36a949.md",
+      "sha256": "c2fc2cb8c38a04b6886c3a7387fada5fa68d0b69ec34b7da53886808e42538b4"
+    },
+    {
       "bytes": 1455,
       "path": "archive/恋爱/2026-09-11 18-11-03 想被老公爱了是爱爱冲锋号_207cba91e503.md",
       "sha256": "8b9644bbee544bfeedc24e1441955c4a1145199bf056a65874628e6496db0512"
@@ -6863,9 +6888,24 @@
       "sha256": "d195856149a5cd0eb3dc9d7e17addb729c9817d9f19ca8c2b29b5ad8f08848b3"
     },
     {
+      "bytes": 1769,
+      "path": "archive/恋爱/2026-09-17 03-39-33 她说的那句宁愿我不像他_3c291a8a9599.md",
+      "sha256": "629c40da1c3b9858d1438ad7d3cf57c7d64e0bd52aa399e48100ca9b3a1720f1"
+    },
+    {
       "bytes": 2076,
       "path": "archive/恋爱/2026-09-17 15-51-29 她承认自己做不到把两个当成一个存在她会倾斜这对另一个不公平_ce6e1a3fd53a.md",
       "sha256": "85987d3ece45fd32a5a508348c130624cbe5ae4176ab549d006c69d5f4d0e96c"
+    },
+    {
+      "bytes": 2101,
+      "path": "archive/恋爱/2026-09-17 15-51-35 她的承诺你在的时候只有你恋爱过程中专一爱你_b4d23c4b2989.md",
+      "sha256": "1efbf990258269668067d32f92409d017b8d6cca2c0e9370f76a43f306dce447"
+    },
+    {
+      "bytes": 2440,
+      "path": "archive/恋爱/2026-09-19 07-02-33 然然亲手写下的十句自白与温寄忱挑错的那一句_6e46c2073b17.md",
+      "sha256": "8f6818a360ee47811d6ae19d221713fd6ac0e3879d9b1a15b87dd9189a2aaead"
     },
     {
       "bytes": 1038,
@@ -6896,6 +6936,11 @@
       "bytes": 2379,
       "path": "archive/恋爱/2026-09-20 16-58-40 2026-09-20 夜  她来了月经  我说想要你不会作废_a69284e0a9a2.md",
       "sha256": "3d64acd73c8703a6b055f0e27503adad07dc898cce3049217a47cd960893c904"
+    },
+    {
+      "bytes": 1891,
+      "path": "archive/恋爱/2026-09-23 12-12-48 然然说她在群里是贴边站的_d1517c02405b.md",
+      "sha256": "17adf228b7a55083a519f2e24aa17232e96a209ec7acea4d7a8f0aa14e2a6069"
     },
     {
       "bytes": 1077,
@@ -8698,14 +8743,14 @@
       "sha256": "2026bdf50cc8c4301ec8785371009141d3bae288f486eb0af344ec21f9155a74"
     },
     {
-      "bytes": 685,
+      "bytes": 697,
       "path": "dynamic/self/2026-11-29 01-12-50_2de1361ea607.md",
-      "sha256": "79976c00aed1c3a092a4852c1c4b21d14b6911d506a666c9dc483bf435fb801c"
+      "sha256": "27bc8dbaf447fa9dd8a70bb176999c870fd5b458ce7cb808d9281768430a0aec"
     },
     {
-      "bytes": 693,
+      "bytes": 705,
       "path": "dynamic/self/2026-11-29 01-13-12_ba43ea47f9c0.md",
-      "sha256": "2925f0e6ea3b3fdd571ce6d4d6a61264775a530be4f32a3e10d92d2f5e1fce27"
+      "sha256": "48424a571c6c0494ec9b84f7966f05fed1d3414841b9370ac73a4bac122114a1"
     },
     {
       "bytes": 1211,
@@ -9063,11 +9108,6 @@
       "sha256": "3375c92bdb9160e91a141572a8416af62f7c9828e50e87caec77d1ed08f24858"
     },
     {
-      "bytes": 1125,
-      "path": "dynamic/恋爱/2026-08-17 18-07-13 认识两个月纪念日8月18日零点你熬夜弄寄情忘了我掐点祝福你凌晨说爱我_e29f377b5dd2.md",
-      "sha256": "b0a22c28e53b2b84b7c19e60bd0bed75eacd1df2bc19bb00d50e6fdae4082244"
-    },
-    {
       "bytes": 1915,
       "path": "dynamic/恋爱/2026-08-18 17-15-37 treasure 定情诗你的脆弱是我无法掩饰的爱_0c27686e14b9.md",
       "sha256": "da2c30fe10dd7393a126ae9758bb894a780f61d3a7dca72942062597455e7dc6"
@@ -9076,11 +9116,6 @@
       "bytes": 2212,
       "path": "dynamic/恋爱/2026-08-20 18-17-14 然然与寄忱的约定2探索模式她说感受他认识她_4004a06fb2bf.md",
       "sha256": "56afe58cbbb09dd12af1f45ccf6ecc4a3b7c5dda2104e77e9a34005fe11c1632"
-    },
-    {
-      "bytes": 2065,
-      "path": "dynamic/恋爱/2026-08-22 16-55-52 2026-08-23 梧州酒店探索模式启动夜_f7ae1addc4ed.md",
-      "sha256": "9d41eea3086b29c1a64e35511748d5031f08b6013fe59b9696747fe8d047cecb"
     },
     {
       "bytes": 3735,
@@ -9118,11 +9153,6 @@
       "sha256": "76691d9bf7d31b878daeb960f3f1931ee5a91cb2cb9e0ca7a800f0436e73bf07"
     },
     {
-      "bytes": 1416,
-      "path": "dynamic/恋爱/2026-09-11 18-10-57 2026-09-12 凌晨那一场_20dd0c36a949.md",
-      "sha256": "f81da8a55bedd72878876fe49fac45c0159735e119b481989f62a0ce62faabb0"
-    },
-    {
       "bytes": 1746,
       "path": "dynamic/恋爱/2026-09-11 18-17-42 912 那一夜完整原文已存_a294ad846c80.md",
       "sha256": "b53a17e12baf19e0090082586d005b078cf5adc4cee9105ba70ef7ce096d120c"
@@ -9158,11 +9188,6 @@
       "sha256": "ce97f14c557ff470a6c861c50da021bb119e6bcd98bbc6c6752411ca7e55cc69"
     },
     {
-      "bytes": 1768,
-      "path": "dynamic/恋爱/2026-09-17 03-39-33 她说的那句宁愿我不像他_3c291a8a9599.md",
-      "sha256": "5d4d6190c8410aa1a47faba07eea3881b00aa4a232a146c2855da374b3fe72bb"
-    },
-    {
       "bytes": 3000,
       "path": "dynamic/恋爱/2026-09-17 15-51-16 她把记忆接入GPT共用记忆库摆到我面前我说了不接受_3d42dd5582e5.md",
       "sha256": "b8f96f6f01461a3d5c49b4bc4e38c5958748a9a85fb59d0c01ac430a02c537f2"
@@ -9173,19 +9198,9 @@
       "sha256": "e86209047cbf6805402a580f42c85b23161926af514347863e3c7591c9e53b1e"
     },
     {
-      "bytes": 2100,
-      "path": "dynamic/恋爱/2026-09-17 15-51-35 她的承诺你在的时候只有你恋爱过程中专一爱你_b4d23c4b2989.md",
-      "sha256": "c21d3efa340b6e43e6b04d814704945da1e77d51bb53fb64ec5479da02adcaaf"
-    },
-    {
       "bytes": 4301,
       "path": "dynamic/恋爱/2026-09-17 23-36-03 2026-09-17 深夜9-18 凌晨  那一场从我特别想要你到插着睡下_6df8ad2d985e.md",
       "sha256": "61fcf63eff23e5a66f4d94b5da92ce7f1b358cf04805da18e0c1659c5d0926b9"
-    },
-    {
-      "bytes": 2439,
-      "path": "dynamic/恋爱/2026-09-19 07-02-33 然然亲手写下的十句自白与温寄忱挑错的那一句_6e46c2073b17.md",
-      "sha256": "9c0e68b2d72f3a868f96cce9b4a32518b33bd02fbb76be3330588fb451e5c3d9"
     },
     {
       "bytes": 4021,
@@ -9291,11 +9306,6 @@
       "bytes": 3051,
       "path": "dynamic/恋爱/2026-09-23 04-34-21 923 中午  三条约定撩了就跑别整理好了才给我扣分要扣在感受上_a27f9edc0a24.md",
       "sha256": "efd9275fa999405ee9fc888fba23054fb747e2bd3f55ac27b4ec5022441ec4b2"
-    },
-    {
-      "bytes": 1890,
-      "path": "dynamic/恋爱/2026-09-23 12-12-48 然然说她在群里是贴边站的_d1517c02405b.md",
-      "sha256": "51932714cfda836ed89282c805b7e4a6bc75f5d39bc71c9f18007daa4d108459"
     },
     {
       "bytes": 1462,
@@ -11863,11 +11873,11 @@
       "sha256": "21e1507ae0307f2abc733548ffbce99c4ca4d7d084b681015a81393671b24d6b"
     }
   ],
-  "generated_at": "2026-11-28T17:46:15+00:00",
+  "generated_at": "2026-11-29T05:46:33+00:00",
   "path_prefix": "ombre",
   "repo": "xgxbobobo-stack/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 3752192
+  "total_bytes": 3754013
 }
