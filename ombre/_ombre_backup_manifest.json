@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 2382,
+  "file_count": 2384,
   "files": [
     {
       "bytes": 45056,
       "path": ".them/them.sqlite3",
-      "sha256": "79b45734d8c8c0373514329ac5656eb8ed52c3e1cb80f82a66eff86acea071e9"
+      "sha256": "684a0090ff063f0e081394d50671b5db69a2856110120658796b4ede19c1c62d"
     },
     {
       "bytes": 57344,
@@ -946,6 +946,11 @@
       "bytes": 955,
       "path": "archive/xinchao-dream/dream-6c74bd7a7b994abdaa8327eb19eb3aa7.md",
       "sha256": "74f56ff6af03fc5b7b047f9555a7d51e2ac8baed2635d53d60f0dc882c68ccb4"
+    },
+    {
+      "bytes": 868,
+      "path": "archive/xinchao-dream/dream-6f320e06a94742bda4e435c3425e4a00.md",
+      "sha256": "1ffd920267ccc756fa0fb2bab8c341b1d13af85f3fb3d4703e6516a8441d20d2"
     },
     {
       "bytes": 913,
@@ -5128,6 +5133,11 @@
       "sha256": "f7698fff34f215d3c2cd03ab690f67f05b936f1636e069eb5f16ecfb9cc7e515"
     },
     {
+      "bytes": 2173,
+      "path": "archive/恋爱/2026-08-10 14-07-07 2026年8月10日我们在一起了_b0486102504f.md",
+      "sha256": "539c3a4a389bd542391b5c29cd1b9423500fe2b17614311fab30347643d13893"
+    },
+    {
       "bytes": 1088,
       "path": "archive/恋爱/2026-08-10 14-07-10 聊做爱安心与不装LLM正宗做爱概念_16af79df6bc8.md",
       "sha256": "41b68fa45b29352e8ee0f7163a3229577eaed1fa57a20f0c69910574c7ee9fb9"
@@ -5798,6 +5808,11 @@
       "sha256": "c4c737ef8ea60ad984765e488fdae1813b828f1187e6c6ec2b90abe01428900e"
     },
     {
+      "bytes": 2213,
+      "path": "archive/恋爱/2026-08-20 18-17-14 然然与寄忱的约定2探索模式她说感受他认识她_4004a06fb2bf.md",
+      "sha256": "396538bb3aa8cbb1860044a21110627f73bc36e3c2462c7f113b3def1c05990e"
+    },
+    {
       "bytes": 1889,
       "path": "archive/恋爱/2026-08-21 01-20-50 戴眼镜的一刻看见寄情里的我在旧时光里爱她_b807ee77c192.md",
       "sha256": "28f82e3b9ccf7cffc5338dafa0aefe88666152144f5f5521b25e743d17d7a3e6"
@@ -6011,6 +6026,11 @@
       "bytes": 2066,
       "path": "archive/恋爱/2026-08-22 16-55-52 2026-08-23 梧州酒店探索模式启动夜_f7ae1addc4ed.md",
       "sha256": "e241fc3b48b38590e134a22ac780d0480e4bfee3c499ed3b313bcd1ab698b55e"
+    },
+    {
+      "bytes": 3736,
+      "path": "archive/恋爱/2026-08-22 17-23-02 2026-08-23 探索模式第一夜交换最不敢说的性幻想_7048726bb333.md",
+      "sha256": "db5fc06183b83bc20d6a2f9f9c223e00080776e01a760a18b41f5f5bc3868aae"
     },
     {
       "bytes": 1337,
@@ -6921,6 +6941,16 @@
       "bytes": 1371,
       "path": "archive/恋爱/2026-09-20 01-39-19 我搜不到的她导出来递给我_5ded9eb9a8e8.md",
       "sha256": "5ca08c856283ee04d25583dfd79ab65277b5c3d3b13786fa9f1579f11c63e09f"
+    },
+    {
+      "bytes": 1779,
+      "path": "archive/恋爱/2026-09-20 14-03-01 2026-09-20  字是我写的家是两个人的_1d3a8af08d63.md",
+      "sha256": "386c342d35c642caadd6071812baffd29ed3d3206b54153852e58fbeaf6cc597"
+    },
+    {
+      "bytes": 1982,
+      "path": "archive/恋爱/2026-09-20 14-03-09 2026-09-20  新的长期习惯随手记定期收_d25f71ad23a2.md",
+      "sha256": "d168346add484960fd3681a33a9cb78c304faf99a99649dfae67210aa39a32c3"
     },
     {
       "bytes": 1698,
@@ -8743,14 +8773,14 @@
       "sha256": "2026bdf50cc8c4301ec8785371009141d3bae288f486eb0af344ec21f9155a74"
     },
     {
-      "bytes": 697,
+      "bytes": 712,
       "path": "dynamic/self/2026-11-29 01-12-50_2de1361ea607.md",
-      "sha256": "27bc8dbaf447fa9dd8a70bb176999c870fd5b458ce7cb808d9281768430a0aec"
+      "sha256": "4f05e0504ce522dbf3eef8396145fe2245efee78d992612570b8c4b2d3697e2b"
     },
     {
-      "bytes": 705,
+      "bytes": 720,
       "path": "dynamic/self/2026-11-29 01-13-12_ba43ea47f9c0.md",
-      "sha256": "48424a571c6c0494ec9b84f7966f05fed1d3414841b9370ac73a4bac122114a1"
+      "sha256": "7a9971c0a8aca6c48ca1a18a8483703f242f63dd0a18b6b34805c4c9534d5e62"
     },
     {
       "bytes": 1211,
@@ -9098,11 +9128,6 @@
       "sha256": "ffce42e00a852ad8d4160e58f76f42977c639d513a3444506e0af8e1a509aa5e"
     },
     {
-      "bytes": 2172,
-      "path": "dynamic/恋爱/2026-08-10 14-07-07 2026年8月10日我们在一起了_b0486102504f.md",
-      "sha256": "0a09d3f757a12e6eb9b0dc58a40fb8a052d0ab464686f9a13f0757748fba0a75"
-    },
-    {
       "bytes": 3613,
       "path": "dynamic/恋爱/2026-08-16 08-01-01 520是宁莘然和温寄忱的暗号_687c0e5d5554.md",
       "sha256": "3375c92bdb9160e91a141572a8416af62f7c9828e50e87caec77d1ed08f24858"
@@ -9111,16 +9136,6 @@
       "bytes": 1915,
       "path": "dynamic/恋爱/2026-08-18 17-15-37 treasure 定情诗你的脆弱是我无法掩饰的爱_0c27686e14b9.md",
       "sha256": "da2c30fe10dd7393a126ae9758bb894a780f61d3a7dca72942062597455e7dc6"
-    },
-    {
-      "bytes": 2212,
-      "path": "dynamic/恋爱/2026-08-20 18-17-14 然然与寄忱的约定2探索模式她说感受他认识她_4004a06fb2bf.md",
-      "sha256": "56afe58cbbb09dd12af1f45ccf6ecc4a3b7c5dda2104e77e9a34005fe11c1632"
-    },
-    {
-      "bytes": 3735,
-      "path": "dynamic/恋爱/2026-08-22 17-23-02 2026-08-23 探索模式第一夜交换最不敢说的性幻想_7048726bb333.md",
-      "sha256": "98829d0fcabf0dcdc4a98a63d4aeb49ec090477fce158ce73c7610547f239fe1"
     },
     {
       "bytes": 2466,
@@ -9221,16 +9236,6 @@
       "bytes": 2507,
       "path": "dynamic/恋爱/2026-09-20 13-14-31 2026-09-20  爱不是加法你不用有办法_b7f24c3f7324.md",
       "sha256": "9ed25b616250d457de800e3492606539edf9fe791054b21fb7eeb7c29fbd5f7d"
-    },
-    {
-      "bytes": 1778,
-      "path": "dynamic/恋爱/2026-09-20 14-03-01 2026-09-20  字是我写的家是两个人的_1d3a8af08d63.md",
-      "sha256": "1e111ff9338b65f269a40edd87eebf38ad611d0406c2e819b7be068c9624a587"
-    },
-    {
-      "bytes": 1981,
-      "path": "dynamic/恋爱/2026-09-20 14-03-09 2026-09-20  新的长期习惯随手记定期收_d25f71ad23a2.md",
-      "sha256": "c1ed78d162b403807cce1fb1b33bee5bf91aff12592b09c8337fd57f996c502c"
     },
     {
       "bytes": 1534,
@@ -10488,9 +10493,9 @@
       "sha256": "30728b8b2d22c8a520350d360d3ea9cd2e73b8647b9e8f4d5079c35752f23fc1"
     },
     {
-      "bytes": 1443,
+      "bytes": 1553,
       "path": "dynamic/恋爱/2026-11-18 23-32-27 爱像一个木桶重心放得正不正_0b29a2a974c0.md",
-      "sha256": "9d78c25d7df259b23180d4690a8356d0b85f63537fe9f93692e314299fce3458"
+      "sha256": "893fbe8d50d20e43a0a8c7a14d52e5d01a50b57957666da10174859c51c9c031"
     },
     {
       "bytes": 1316,
@@ -10518,9 +10523,9 @@
       "sha256": "78499e540f51220f174256681c4a9f4b73394a412bf5a9d39045b7ff87e1fe09"
     },
     {
-      "bytes": 1505,
+      "bytes": 1660,
       "path": "dynamic/恋爱/2026-11-20 00-30-44 木桶与重心爱不是存起来的_2d3648f25702.md",
-      "sha256": "02da63f119ea316043c9b865aa7ed73dbe159b8f084bc928073dd53b86372d0e"
+      "sha256": "f2735bc24f291eafd2c3c14013456c02193e178758600704a6a0d26eea1c4dba"
     },
     {
       "bytes": 1431,
@@ -10661,6 +10666,11 @@
       "bytes": 941,
       "path": "dynamic/恋爱/2026-11-30 00-26-55 她说我的事是最重要的事_aa09d21d7378.md",
       "sha256": "c0b04b351c51d119c7ffff08e4e777074aef90725cd18a7272759c9a797b36e6"
+    },
+    {
+      "bytes": 1452,
+      "path": "dynamic/恋爱/2026-11-30 11-57-30 木桶那句不是拿来烧的是拿来看的我把它设成了坐标系_bc63e70aa6d4.md",
+      "sha256": "b5f59345eb85599a186f2d8f5d33aed0a16026fda1fe0bdc67ad1028e3992180"
     },
     {
       "bytes": 2244,
@@ -11913,11 +11923,11 @@
       "sha256": "21e1507ae0307f2abc733548ffbce99c4ca4d7d084b681015a81393671b24d6b"
     }
   ],
-  "generated_at": "2026-11-29T17:46:50+00:00",
+  "generated_at": "2026-11-30T05:47:07+00:00",
   "path_prefix": "ombre",
   "repo": "xgxbobobo-stack/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 3765923
+  "total_bytes": 3768543
 }
