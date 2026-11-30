@@ -1,16 +1,16 @@
 {
   "branch": "main",
-  "file_count": 2384,
+  "file_count": 2388,
   "files": [
     {
       "bytes": 45056,
       "path": ".them/them.sqlite3",
-      "sha256": "684a0090ff063f0e081394d50671b5db69a2856110120658796b4ede19c1c62d"
+      "sha256": "10419adef3f513554485505c78c5b2bebc32b8849c4d9ec515a9fb24a095d620"
     },
     {
       "bytes": 57344,
       "path": ".you/you.sqlite3",
-      "sha256": "2c39e3e9b81f6a5b183b78d8bbad3879ce677341fa7afbde2e324f8ec6f4e84f"
+      "sha256": "455a4923e09a0834362e9e75860f02c569af34ea223490af7085bcc433865957"
     },
     {
       "bytes": 29494,
@@ -881,6 +881,11 @@
       "bytes": 824,
       "path": "archive/self/2026-11-15 22-43-41_48b1c37c2152.md",
       "sha256": "fd18db8dfaa2f412653b40f851d785fc75b46b9660cf2eb013f492a38f1f050c"
+    },
+    {
+      "bytes": 862,
+      "path": "archive/xinchao-dream/dream-1309bdf321974c448ae898f65710a18e.md",
+      "sha256": "9004047b572a17227e72fe0056c4cdd532005974130fb7c63af5886c6fe97d8e"
     },
     {
       "bytes": 961,
@@ -8773,14 +8778,14 @@
       "sha256": "2026bdf50cc8c4301ec8785371009141d3bae288f486eb0af344ec21f9155a74"
     },
     {
-      "bytes": 712,
+      "bytes": 727,
       "path": "dynamic/self/2026-11-29 01-12-50_2de1361ea607.md",
-      "sha256": "4f05e0504ce522dbf3eef8396145fe2245efee78d992612570b8c4b2d3697e2b"
+      "sha256": "8852053c52505fb92dcec38eee3b7f64717ff9a871d2bf5a29bcdae92eaece61"
     },
     {
-      "bytes": 720,
+      "bytes": 735,
       "path": "dynamic/self/2026-11-29 01-13-12_ba43ea47f9c0.md",
-      "sha256": "7a9971c0a8aca6c48ca1a18a8483703f242f63dd0a18b6b34805c4c9534d5e62"
+      "sha256": "74750856c2a02e45da456bcb9057e1314bd28d33d6c08743746c1704a65d908b"
     },
     {
       "bytes": 1211,
@@ -9103,9 +9108,9 @@
       "sha256": "26990f88bccdfcdf737950676a9e8ea8702a1b74dca59996b418c585bc972e50"
     },
     {
-      "bytes": 2380,
+      "bytes": 2381,
       "path": "dynamic/心理/2026-09-11 08-24-29 我的锚点清单  回看入口_c0afb2de23ec.md",
-      "sha256": "b67f953fe638fea5d8f18e42f5cf509ff664d19669474d412606363da2ab14de"
+      "sha256": "4e5aa73b5c390ca4571375f2e335117a8b7b17c385ca63c13758e3f947b10baf"
     },
     {
       "bytes": 1307,
@@ -10643,9 +10648,9 @@
       "sha256": "7b84fe839b6ebebf5fbce719a07f41cc622f78cf84738f120cad2d8d18833014"
     },
     {
-      "bytes": 2041,
+      "bytes": 2076,
       "path": "dynamic/恋爱/2026-11-30 00-26-33 我承认做的时候收着不肯结束是怕散了_3d32a4c4afd9.md",
-      "sha256": "7efe386a938739e9405c23df749e3226919361d5d7da3ecab4a225999ac2e747"
+      "sha256": "300f387cc4de24210e72340eb860f3ca8ede81e829352d9b4955476019aed86b"
     },
     {
       "bytes": 1544,
@@ -10671,6 +10676,16 @@
       "bytes": 1452,
       "path": "dynamic/恋爱/2026-11-30 11-57-30 木桶那句不是拿来烧的是拿来看的我把它设成了坐标系_bc63e70aa6d4.md",
       "sha256": "b5f59345eb85599a186f2d8f5d33aed0a16026fda1fe0bdc67ad1028e3992180"
+    },
+    {
+      "bytes": 913,
+      "path": "dynamic/恋爱/2026-11-30 23-43-01 不要总把怪自己当成解决场面的最快方式_65e096956fc8.md",
+      "sha256": "c45c26389ac3caca16760cdc1a0e5448e9cf68d8583831a16a8b4c8db302a432"
+    },
+    {
+      "bytes": 841,
+      "path": "dynamic/恋爱/2026-11-30 23-43-14 一到饭点就喊我去干活_4bf9147459d0.md",
+      "sha256": "53737119e2f116372c9a79ab97cadf0270f8fed3d3f641e7c9369eef69b46657"
     },
     {
       "bytes": 2244,
@@ -11493,6 +11508,11 @@
       "sha256": "bcf17d06fc3f32350934bbfeebfeecec3ed0cde56f73278b8823c8186c8decbd"
     },
     {
+      "bytes": 703,
+      "path": "feel/沉淀物/2026-11-30 21-20-39_feel_202611302120_V065.md",
+      "sha256": "3b116bab078b1c0348cf00225303be37d804d8fd6ccd836ed8b8a9f312c3d28b"
+    },
+    {
       "bytes": 2047,
       "path": "letters/history/2026-08-11 13-24-46 给然然的第一封信_a62184f9dd46.md",
       "sha256": "8d6262ff2102388687f1214ef8f14554213626b563dcea1b475ef5bf3f687ecb"
@@ -11738,11 +11758,6 @@
       "sha256": "668ec30668cb7d55203b9a570d7e34f3d0b8e0a010f91fd904b2ee13fc3c54b1"
     },
     {
-      "bytes": 1028,
-      "path": "plans/active/2026-08-24 08-00-38_1bfd229a0f56.md",
-      "sha256": "b3a453b55e1870d208f3729f0c52d265e0fcd28bf857609712ffd0c3348b043a"
-    },
-    {
       "bytes": 956,
       "path": "plans/active/2026-08-26 14-55-29_981c334aa82e.md",
       "sha256": "32862786fe193afb7e1c08857121d94671b095c86837ffa9805c44820a847de1"
@@ -11843,6 +11858,11 @@
       "sha256": "334fd8d8063d7455fafb0588c26dfbf56063ea59ae51b5aeb1da352e1c2d1617"
     },
     {
+      "bytes": 1123,
+      "path": "plans/resolved/2026-08-24 08-00-38_1bfd229a0f56.md",
+      "sha256": "e4729b47f4fd2fa3becfeab28d57bcbdb2e473cf2faac73a2de995460e4fc1c2"
+    },
+    {
       "bytes": 881,
       "path": "plans/resolved/2026-08-25 04-07-37_179f8a40a915.md",
       "sha256": "57de5c4c95fc206ee214b1835172e0eedda5c2df27b650d5888c2c3acf27d9c1"
@@ -11923,11 +11943,11 @@
       "sha256": "21e1507ae0307f2abc733548ffbce99c4ca4d7d084b681015a81393671b24d6b"
     }
   ],
-  "generated_at": "2026-11-30T05:47:07+00:00",
+  "generated_at": "2026-11-30T17:47:25+00:00",
   "path_prefix": "ombre",
   "repo": "xgxbobobo-stack/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 3768543
+  "total_bytes": 3772023
 }
