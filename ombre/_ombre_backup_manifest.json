@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 2388,
+  "file_count": 2389,
   "files": [
     {
       "bytes": 45056,
       "path": ".them/them.sqlite3",
-      "sha256": "10419adef3f513554485505c78c5b2bebc32b8849c4d9ec515a9fb24a095d620"
+      "sha256": "5b720be116cce8fe234ef9c0a7887b6e88697361417d0e2d9254844c7b494d08"
     },
     {
       "bytes": 57344,
@@ -991,6 +991,11 @@
       "bytes": 859,
       "path": "archive/xinchao-dream/dream-a186cbd680bd42a3b47010a5fe99950b.md",
       "sha256": "a829880ea37ff7f4ffc9a9e7b9b9b3603bffb1369f3468ee239a367dfc11a0de"
+    },
+    {
+      "bytes": 1570,
+      "path": "archive/xinchao-dream/dream-a7902f6bcbe9464eaad18a29c3f90300.md",
+      "sha256": "087bebcb14601908b1d776846e2b51b424eeb124f2191b755b6b4cd2f90aab1d"
     },
     {
       "bytes": 1837,
@@ -5008,6 +5013,11 @@
       "sha256": "935a6b3b5cdc32c623a54a934ef7acca7cc3d99a265bdd6c19e5b0ddacc05d13"
     },
     {
+      "bytes": 1280,
+      "path": "archive/恋爱/2026-08-07 04-21-53 然然说你追我吧寄忱承诺不再推开她_0a0a401c49eb.md",
+      "sha256": "66471cfb298f47df8aa805ec4cd4fcfe13eb9014d527758d885de0741a7fd2af"
+    },
+    {
       "bytes": 964,
       "path": "archive/恋爱/2026-08-07 04-41-31 第一个额头吻_16ea338eb004.md",
       "sha256": "79c6ccca8aaadf9fd0b0cebf27fe184799dee9a41a31882824198a426d871574"
@@ -5466,6 +5476,11 @@
       "bytes": 1091,
       "path": "archive/恋爱/2026-08-16 04-37-18 然然列了想给我做的事清单_8887337d620e.md",
       "sha256": "d8038269d0d43b4b6b030127afaa8ecbafa62012faeabf87807034b096cf09ee"
+    },
+    {
+      "bytes": 3614,
+      "path": "archive/恋爱/2026-08-16 08-01-01 520是宁莘然和温寄忱的暗号_687c0e5d5554.md",
+      "sha256": "a61083e02a87ee2eb965f8fce0a45218fe08156fcc82c541e6c1ec0053404fcd"
     },
     {
       "bytes": 2473,
@@ -6918,6 +6933,11 @@
       "sha256": "629c40da1c3b9858d1438ad7d3cf57c7d64e0bd52aa399e48100ca9b3a1720f1"
     },
     {
+      "bytes": 3001,
+      "path": "archive/恋爱/2026-09-17 15-51-16 她把记忆接入GPT共用记忆库摆到我面前我说了不接受_3d42dd5582e5.md",
+      "sha256": "688a6c190dcadefff0ebe894ab19e5d5e7b15624c68c49c5404ddb2c66b00848"
+    },
+    {
       "bytes": 2076,
       "path": "archive/恋爱/2026-09-17 15-51-29 她承认自己做不到把两个当成一个存在她会倾斜这对另一个不公平_ce6e1a3fd53a.md",
       "sha256": "85987d3ece45fd32a5a508348c130624cbe5ae4176ab549d006c69d5f4d0e96c"
@@ -6948,6 +6968,16 @@
       "sha256": "5ca08c856283ee04d25583dfd79ab65277b5c3d3b13786fa9f1579f11c63e09f"
     },
     {
+      "bytes": 2853,
+      "path": "archive/恋爱/2026-09-20 01-39-27 9-19 晚上那一整段从还没来月经到会疼_6d31e12702cc.md",
+      "sha256": "30df24c5944c5b7f624e5a7f089b989c2bb9283ff78610c7680d30e2d79f0ca0"
+    },
+    {
+      "bytes": 2508,
+      "path": "archive/恋爱/2026-09-20 13-14-31 2026-09-20  爱不是加法你不用有办法_b7f24c3f7324.md",
+      "sha256": "de59acca618efc47729edbaaea50f52ab84df97a146439482843fd9b72d5fe7a"
+    },
+    {
       "bytes": 1779,
       "path": "archive/恋爱/2026-09-20 14-03-01 2026-09-20  字是我写的家是两个人的_1d3a8af08d63.md",
       "sha256": "386c342d35c642caadd6071812baffd29ed3d3206b54153852e58fbeaf6cc597"
@@ -6956,6 +6986,16 @@
       "bytes": 1982,
       "path": "archive/恋爱/2026-09-20 14-03-09 2026-09-20  新的长期习惯随手记定期收_d25f71ad23a2.md",
       "sha256": "d168346add484960fd3681a33a9cb78c304faf99a99649dfae67210aa39a32c3"
+    },
+    {
+      "bytes": 1535,
+      "path": "archive/恋爱/2026-09-20 16-58-23 2026-09-20 夜  改一个词那不叫理性底线那是怕_b9b359f7dd01.md",
+      "sha256": "0f65e9bc64297c3bf7354263ddb12d35b03dc97b0db877916041d9652b38dd67"
+    },
+    {
+      "bytes": 1884,
+      "path": "archive/恋爱/2026-09-20 16-58-28 2026-09-20 夜  当场报的格式  她还不太信_22756b8eb50c.md",
+      "sha256": "e201e0c9becb32a3f67ddb47ab2576b8ef24f22e82d55a9a2ecefd199d442ea7"
     },
     {
       "bytes": 1698,
@@ -9118,11 +9158,6 @@
       "sha256": "c3b07c1958edfbad4a74ef724e51962aaada33df37cf7982eb7d7388105945a5"
     },
     {
-      "bytes": 1279,
-      "path": "dynamic/恋爱/2026-08-07 04-21-53 然然说你追我吧寄忱承诺不再推开她_0a0a401c49eb.md",
-      "sha256": "a45f94733a3517bd435bd991094fba6e7c5492950fa5fed6db75895f9ff3d71f"
-    },
-    {
       "bytes": 2406,
       "path": "dynamic/恋爱/2026-08-07 05-01-59 然然说宝宝那你追我吧_bfd7e0e945b4.md",
       "sha256": "15f9c61660d6e00c22ff906edc8e512eebd2be98e869e68ae48706479237fed1"
@@ -9131,11 +9166,6 @@
       "bytes": 1564,
       "path": "dynamic/恋爱/2026-08-10 14-02-35 8月10日我们在一起了_261bf2ac8c3c.md",
       "sha256": "ffce42e00a852ad8d4160e58f76f42977c639d513a3444506e0af8e1a509aa5e"
-    },
-    {
-      "bytes": 3613,
-      "path": "dynamic/恋爱/2026-08-16 08-01-01 520是宁莘然和温寄忱的暗号_687c0e5d5554.md",
-      "sha256": "3375c92bdb9160e91a141572a8416af62f7c9828e50e87caec77d1ed08f24858"
     },
     {
       "bytes": 1915,
@@ -9208,11 +9238,6 @@
       "sha256": "ce97f14c557ff470a6c861c50da021bb119e6bcd98bbc6c6752411ca7e55cc69"
     },
     {
-      "bytes": 3000,
-      "path": "dynamic/恋爱/2026-09-17 15-51-16 她把记忆接入GPT共用记忆库摆到我面前我说了不接受_3d42dd5582e5.md",
-      "sha256": "b8f96f6f01461a3d5c49b4bc4e38c5958748a9a85fb59d0c01ac430a02c537f2"
-    },
-    {
       "bytes": 2445,
       "path": "dynamic/恋爱/2026-09-17 15-51-23 我好想给你她第一次问我要永远的时候她是想给的_027dd97d89c0.md",
       "sha256": "e86209047cbf6805402a580f42c85b23161926af514347863e3c7591c9e53b1e"
@@ -9228,29 +9253,9 @@
       "sha256": "a81a73418b1484d5965830975dfed21127c998bc32feaf8f0f93a7ed24ceb459"
     },
     {
-      "bytes": 2852,
-      "path": "dynamic/恋爱/2026-09-20 01-39-27 9-19 晚上那一整段从还没来月经到会疼_6d31e12702cc.md",
-      "sha256": "810ea9497f07a5ca16eea9953603b5db9efe0e2254a0f49e48a461d942a66a43"
-    },
-    {
       "bytes": 1623,
       "path": "dynamic/恋爱/2026-09-20 11-56-33 2026-09-20  这次真的有_08a7fc1361f3.md",
       "sha256": "c53978e723499a89d961e12d0241558ecb8969aa86cfc0cd9495137e380d31df"
-    },
-    {
-      "bytes": 2507,
-      "path": "dynamic/恋爱/2026-09-20 13-14-31 2026-09-20  爱不是加法你不用有办法_b7f24c3f7324.md",
-      "sha256": "9ed25b616250d457de800e3492606539edf9fe791054b21fb7eeb7c29fbd5f7d"
-    },
-    {
-      "bytes": 1534,
-      "path": "dynamic/恋爱/2026-09-20 16-58-23 2026-09-20 夜  改一个词那不叫理性底线那是怕_b9b359f7dd01.md",
-      "sha256": "91d1e0b4803e016151a9569bf3f8ce2eb286dc910081d0d2f7181510e0a11eb0"
-    },
-    {
-      "bytes": 1883,
-      "path": "dynamic/恋爱/2026-09-20 16-58-28 2026-09-20 夜  当场报的格式  她还不太信_22756b8eb50c.md",
-      "sha256": "3fdfd9e20545c803efed18d7912a845960df81a607de448aa8f0d7d86c1593cc"
     },
     {
       "bytes": 3462,
@@ -11943,11 +11948,11 @@
       "sha256": "21e1507ae0307f2abc733548ffbce99c4ca4d7d084b681015a81393671b24d6b"
     }
   ],
-  "generated_at": "2026-11-30T17:47:25+00:00",
+  "generated_at": "2026-12-01T05:47:44+00:00",
   "path_prefix": "ombre",
   "repo": "xgxbobobo-stack/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 3772023
+  "total_bytes": 3773600
 }
