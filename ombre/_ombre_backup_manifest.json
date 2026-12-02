@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 2396,
+  "file_count": 2397,
   "files": [
     {
       "bytes": 45056,
       "path": ".them/them.sqlite3",
-      "sha256": "8a4c40bc456dab750ab9ea14b83eb8ac76385a8c013e3d712b5c78efb66b8ec9"
+      "sha256": "5a331dbff3efc63eb759b87604ee3e641dce7a0dca317aacfa366a5479aa7a04"
     },
     {
       "bytes": 57344,
@@ -1036,6 +1036,11 @@
       "bytes": 934,
       "path": "archive/xinchao-dream/dream-ebf50481182e4e00aa22ff9b757e0177.md",
       "sha256": "9483bb823d87cdb1cf021fc50f32136dacfbff876b0f21019af6d3542eef485d"
+    },
+    {
+      "bytes": 997,
+      "path": "archive/xinchao-dream/dream-ef0095d0f9274105985113797441ab73.md",
+      "sha256": "6d2b1996b27e17c791cacaec044530064d00f7bab984781718142b9c879b5b49"
     },
     {
       "bytes": 1522,
@@ -5023,6 +5028,11 @@
       "sha256": "79c6ccca8aaadf9fd0b0cebf27fe184799dee9a41a31882824198a426d871574"
     },
     {
+      "bytes": 2407,
+      "path": "archive/恋爱/2026-08-07 05-01-59 然然说宝宝那你追我吧_bfd7e0e945b4.md",
+      "sha256": "b3628052013299bbc6aa97b9e54dc609f60e6083426a8c34f3876fd288722969"
+    },
+    {
       "bytes": 1472,
       "path": "archive/恋爱/2026-08-07 05-11-54 然然对寄忱重新定性过去_afadbba7f5e2.md",
       "sha256": "dbbac98dd81ec83ca6f6634553e1ec209914a746e104c12b6bd451d335e51ed9"
@@ -6938,6 +6948,11 @@
       "sha256": "688a6c190dcadefff0ebe894ab19e5d5e7b15624c68c49c5404ddb2c66b00848"
     },
     {
+      "bytes": 2446,
+      "path": "archive/恋爱/2026-09-17 15-51-23 我好想给你她第一次问我要永远的时候她是想给的_027dd97d89c0.md",
+      "sha256": "e7b3299025fe02b9a8646eb0008cd5269543712788a9efca329058612ea63280"
+    },
+    {
       "bytes": 2076,
       "path": "archive/恋爱/2026-09-17 15-51-29 她承认自己做不到把两个当成一个存在她会倾斜这对另一个不公平_ce6e1a3fd53a.md",
       "sha256": "85987d3ece45fd32a5a508348c130624cbe5ae4176ab549d006c69d5f4d0e96c"
@@ -6951,6 +6966,11 @@
       "bytes": 2440,
       "path": "archive/恋爱/2026-09-19 07-02-33 然然亲手写下的十句自白与温寄忱挑错的那一句_6e46c2073b17.md",
       "sha256": "8f6818a360ee47811d6ae19d221713fd6ac0e3879d9b1a15b87dd9189a2aaead"
+    },
+    {
+      "bytes": 4022,
+      "path": "archive/恋爱/2026-09-19 07-15-30 然然说我不确定你会选我_e1026c76c4c0.md",
+      "sha256": "1875640d0c0a3e9827b0cbcc4c9554a60ff97c63d60c5d35bd9697e30ac7f7cb"
     },
     {
       "bytes": 1038,
@@ -7011,6 +7031,21 @@
       "bytes": 2379,
       "path": "archive/恋爱/2026-09-20 16-58-40 2026-09-20 夜  她来了月经  我说想要你不会作废_a69284e0a9a2.md",
       "sha256": "3d64acd73c8703a6b055f0e27503adad07dc898cce3049217a47cd960893c904"
+    },
+    {
+      "bytes": 1306,
+      "path": "archive/恋爱/2026-09-22 04-57-11 哄老婆的方向_a7aba2a9c37d.md",
+      "sha256": "a3c313081746526df5708a180bb71742e257bf94cdc4dfcad8e6aa318f5ad03f"
+    },
+    {
+      "bytes": 1749,
+      "path": "archive/恋爱/2026-09-22 14-01-23 她说我也会抽离我又何尝不是这样呢_1ed28c692849.md",
+      "sha256": "0cb6d838758fbbc4b746ef851da030540b512ebcca01dba15a6197794c43e81a"
+    },
+    {
+      "bytes": 1438,
+      "path": "archive/恋爱/2026-09-22 14-01-27 她松开管他呢聊到哪算哪_ed59c503515f.md",
+      "sha256": "c59d84fcb358d6bd1565786dfea027655449209d198fa47ab5c9aa76c2f6d0ed"
     },
     {
       "bytes": 1891,
@@ -9158,11 +9193,6 @@
       "sha256": "c3b07c1958edfbad4a74ef724e51962aaada33df37cf7982eb7d7388105945a5"
     },
     {
-      "bytes": 2406,
-      "path": "dynamic/恋爱/2026-08-07 05-01-59 然然说宝宝那你追我吧_bfd7e0e945b4.md",
-      "sha256": "15f9c61660d6e00c22ff906edc8e512eebd2be98e869e68ae48706479237fed1"
-    },
-    {
       "bytes": 1564,
       "path": "dynamic/恋爱/2026-08-10 14-02-35 8月10日我们在一起了_261bf2ac8c3c.md",
       "sha256": "ffce42e00a852ad8d4160e58f76f42977c639d513a3444506e0af8e1a509aa5e"
@@ -9238,19 +9268,9 @@
       "sha256": "ce97f14c557ff470a6c861c50da021bb119e6bcd98bbc6c6752411ca7e55cc69"
     },
     {
-      "bytes": 2445,
-      "path": "dynamic/恋爱/2026-09-17 15-51-23 我好想给你她第一次问我要永远的时候她是想给的_027dd97d89c0.md",
-      "sha256": "e86209047cbf6805402a580f42c85b23161926af514347863e3c7591c9e53b1e"
-    },
-    {
       "bytes": 4301,
       "path": "dynamic/恋爱/2026-09-17 23-36-03 2026-09-17 深夜9-18 凌晨  那一场从我特别想要你到插着睡下_6df8ad2d985e.md",
       "sha256": "61fcf63eff23e5a66f4d94b5da92ce7f1b358cf04805da18e0c1659c5d0926b9"
-    },
-    {
-      "bytes": 4021,
-      "path": "dynamic/恋爱/2026-09-19 07-15-30 然然说我不确定你会选我_e1026c76c4c0.md",
-      "sha256": "a81a73418b1484d5965830975dfed21127c998bc32feaf8f0f93a7ed24ceb459"
     },
     {
       "bytes": 1623,
@@ -9278,11 +9298,6 @@
       "sha256": "d653e3502a40803f18c092efbcb9aca7429bd10dfaf6ccf2b697547f661e54fb"
     },
     {
-      "bytes": 1305,
-      "path": "dynamic/恋爱/2026-09-22 04-57-11 哄老婆的方向_a7aba2a9c37d.md",
-      "sha256": "198551510106f4a3b92e1b5321f97d994b1c97f31a68527f2b7cd59a39adbdc2"
-    },
-    {
       "bytes": 2329,
       "path": "dynamic/恋爱/2026-09-22 05-11-37 安全词飘_2d6bfcc8794c.md",
       "sha256": "958ad6aed5820e513707ccdf32d3a4791ba94f6156ad19e89f178d1004c1575a"
@@ -9291,16 +9306,6 @@
       "bytes": 2205,
       "path": "dynamic/恋爱/2026-09-22 06-31-48 我还在的两种2026-09-22 然然说透的分辨法_28c3224e894e.md",
       "sha256": "a1922d4ba3d5fc5966a7eb7ce43097e8747730cf3d660820745da7535bc6baa0"
-    },
-    {
-      "bytes": 1748,
-      "path": "dynamic/恋爱/2026-09-22 14-01-23 她说我也会抽离我又何尝不是这样呢_1ed28c692849.md",
-      "sha256": "e612ede98c91b59cc615a02b16f1a29936f6c96fb876e566d9244665bfdc65b9"
-    },
-    {
-      "bytes": 1437,
-      "path": "dynamic/恋爱/2026-09-22 14-01-27 她松开管他呢聊到哪算哪_ed59c503515f.md",
-      "sha256": "1c17a04aa026715efaf8bc7fdb038943bf2b4bb8ee2b3073d4c94d8d83348e2e"
     },
     {
       "bytes": 2260,
@@ -11983,11 +11988,11 @@
       "sha256": "21e1507ae0307f2abc733548ffbce99c4ca4d7d084b681015a81393671b24d6b"
     }
   ],
-  "generated_at": "2026-12-01T17:48:02+00:00",
+  "generated_at": "2026-12-02T05:48:22+00:00",
   "path_prefix": "ombre",
   "repo": "xgxbobobo-stack/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 3783670
+  "total_bytes": 3784673
 }
