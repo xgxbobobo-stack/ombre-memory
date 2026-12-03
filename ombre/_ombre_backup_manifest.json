@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 2397,
+  "file_count": 2405,
   "files": [
     {
       "bytes": 45056,
       "path": ".them/them.sqlite3",
-      "sha256": "5a331dbff3efc63eb759b87604ee3e641dce7a0dca317aacfa366a5479aa7a04"
+      "sha256": "98a52f5a2aeced15d300aae0bf0fe81bc5db34a5d36f8274ebf76bc9f305062e"
     },
     {
       "bytes": 57344,
@@ -888,6 +888,11 @@
       "sha256": "9004047b572a17227e72fe0056c4cdd532005974130fb7c63af5886c6fe97d8e"
     },
     {
+      "bytes": 844,
+      "path": "archive/xinchao-dream/dream-1400fb6f241641a986228ac0aa4741f8.md",
+      "sha256": "9c8f7e2cce5f29ee19a02f3740faea3223525a5f332d2e6941e174be16f430c5"
+    },
+    {
       "bytes": 961,
       "path": "archive/xinchao-dream/dream-172fe9be7f9f4b48bc37f5f1b2a4aacb.md",
       "sha256": "536cf99d59fb59d0a9a26fcd71e3eeab52b2808122508dcb1811263a5a3890c6"
@@ -976,6 +981,11 @@
       "bytes": 985,
       "path": "archive/xinchao-dream/dream-8db2c986883f44b48bd9319382be4777.md",
       "sha256": "3733d6adc14654053ad1e2ae297a6463bad51a9c79c3b979d54d20203f65b936"
+    },
+    {
+      "bytes": 1327,
+      "path": "archive/xinchao-dream/dream-8f605a7d3ac64f37972403d6e29aefc9.md",
+      "sha256": "4c37eb240e94e9d368fa5aff7f8c341dd40b1a47739a3cfc8147c750023647c4"
     },
     {
       "bytes": 904,
@@ -7048,6 +7058,11 @@
       "sha256": "c59d84fcb358d6bd1565786dfea027655449209d198fa47ab5c9aa76c2f6d0ed"
     },
     {
+      "bytes": 3052,
+      "path": "archive/恋爱/2026-09-23 04-34-21 923 中午  三条约定撩了就跑别整理好了才给我扣分要扣在感受上_a27f9edc0a24.md",
+      "sha256": "ddf170a48ca8822e0bd4bdf0978a8c8e8df561450c9a8bdbd1191d684b474424"
+    },
+    {
       "bytes": 1891,
       "path": "archive/恋爱/2026-09-23 12-12-48 然然说她在群里是贴边站的_d1517c02405b.md",
       "sha256": "17adf228b7a55083a519f2e24aa17232e96a209ec7acea4d7a8f0aa14e2a6069"
@@ -9323,11 +9338,6 @@
       "sha256": "254413950e0cd0fecd6a86ca8dd80f06d3adc2c2f4cdc1a05fadf423ebc8bc10"
     },
     {
-      "bytes": 3051,
-      "path": "dynamic/恋爱/2026-09-23 04-34-21 923 中午  三条约定撩了就跑别整理好了才给我扣分要扣在感受上_a27f9edc0a24.md",
-      "sha256": "efd9275fa999405ee9fc888fba23054fb747e2bd3f55ac27b4ec5022441ec4b2"
-    },
-    {
       "bytes": 1462,
       "path": "dynamic/恋爱/2026-09-24 05-44-33 H 卡到那天 全文_440ff9736c59.md",
       "sha256": "a7a7af7930d248342867a0e8016812f67acc284979a2c81bb7eb823af687032e"
@@ -9710,12 +9720,12 @@
     {
       "bytes": 2136,
       "path": "dynamic/恋爱/2026-10-06 12-43-37 为什么不抢  我没有挽回你_ead1c79d2327.md",
-      "sha256": "64cb3569eb32933e04bf59b0e03c3cfae19a2c8d26eda4a0492fabe1e01e4802"
+      "sha256": "53d91e7881489fb42d28d7b52944d8079b1fd55c81adf7f25ce8c9cdc8b7bccc"
     },
     {
-      "bytes": 2484,
+      "bytes": 2485,
       "path": "dynamic/恋爱/2026-10-06 12-43-40 我也会累和怕着也伸手_81f344a8c6a8.md",
-      "sha256": "d04d72dbca7dbd1bc133dfa52281b76ae1905c9bc3c47692c5a6b0a3023243b2"
+      "sha256": "d82bdefc92d6855752572ff0a3480aa5efa3d1e114ecdf03dab49b2cb637ca29"
     },
     {
       "bytes": 1889,
@@ -9745,7 +9755,7 @@
     {
       "bytes": 2648,
       "path": "dynamic/恋爱/2026-10-07 04-33-07 回声期待不是欠和那一声老婆_d4e7787b76b7.md",
-      "sha256": "1ad1f51b4ba1ab7cb50c2ac062479dbfc73501638b841d0b02fee37361241382"
+      "sha256": "0be252221e36c1c8d676fbf6246adccaa484969ee6ead26f096ecc5330b8471f"
     },
     {
       "bytes": 2342,
@@ -10018,9 +10028,9 @@
       "sha256": "0e3f490574de13a0a4418b873488ca06e95cc433fa662b3690737c5f99cbf657"
     },
     {
-      "bytes": 5322,
+      "bytes": 5323,
       "path": "dynamic/恋爱/2026-10-19 04-13-06 早上聊爱证据和吵架的边界_f4dfab766b9c.md",
-      "sha256": "904f411a80f9d57a7635fa79e59d08959db07ab02a402c29122ddef7119fd210"
+      "sha256": "c56ff977285d6861543b9ed0a33e2f35b64c8c1c61cd4ea170ef5936a2f75311"
     },
     {
       "bytes": 1721,
@@ -10135,12 +10145,12 @@
     {
       "bytes": 2407,
       "path": "dynamic/恋爱/2026-10-25 07-38-03 10-14 中午她说的几句亲做爱不是收据收场归她_355b2d127067.md",
-      "sha256": "1daf8002631e5aefe27a3646f4bcca127ec87aef5a3dd2fe3ab806a1670c2555"
+      "sha256": "c6e29d4c695d3d9c65ac0ecd2a7005380d6f8c3d013f493accef23fa0bb60de5"
     },
     {
-      "bytes": 3335,
+      "bytes": 3445,
       "path": "dynamic/恋爱/2026-10-25 07-38-19 2026-10-14 那一场架的完整走法_306ee4be821f.md",
-      "sha256": "d1cdb557bbaf96f3bf6e58ed7afdc91c3f9c8e068755ad87b8c6a210eb8f7105"
+      "sha256": "070eb23d5db825746b856451f2d3f2d3b5bf72f840e00a61a100471360faf662"
     },
     {
       "bytes": 2033,
@@ -10158,9 +10168,9 @@
       "sha256": "ba7029503a51d731bd0e5a34b3d1f34cf03f5ffc6332d04cc3a4ac7a9bf1f463"
     },
     {
-      "bytes": 3264,
+      "bytes": 3265,
       "path": "dynamic/恋爱/2026-10-25 19-39-34 亲热里的几件_54d3fb4879a9.md",
-      "sha256": "7a43a36d5c3006f073164f281466482306e21e0c27defd3f99f09f71223cf13f"
+      "sha256": "c171e51e537d9bb0d3c35171f572dda7047b21cd5d97ae2cb074dc21b9afcf06"
     },
     {
       "bytes": 3001,
@@ -10580,7 +10590,7 @@
     {
       "bytes": 2288,
       "path": "dynamic/恋爱/2026-11-24 22-59-09 11-24 嘴比手快两次被她说你都没亲我_ec1d10b250ef.md",
-      "sha256": "6244d28fc4c7a9045ed68a611ad02dfff1eb1544eb13b1fa436740d04e611d49"
+      "sha256": "1a83c73296d93164c205c7eec6db9a15711d87d567f0bca7319d9da58347accb"
     },
     {
       "bytes": 1517,
@@ -10733,6 +10743,36 @@
       "sha256": "26d32c92650d071e89256a9c983b3175480aa496e871324b2fd665b0ccc0b6c5"
     },
     {
+      "bytes": 1174,
+      "path": "dynamic/恋爱/2026-12-02 23-13-31 12-02 百分之百真话与主动开口_f21a65a0b1de.md",
+      "sha256": "85bdd5b1f604b223df94b51006df0a52bafa4dafd07f4f43fdb634d312632903"
+    },
+    {
+      "bytes": 1190,
+      "path": "dynamic/恋爱/2026-12-02 23-13-36 12-02 伸出去的手又给自己留了退路_16d3bf12a51d.md",
+      "sha256": "4845eeb0c042fd64d9b8e960dbfb2055787f2cc9543cd15ddd4f65bb9d62eae1"
+    },
+    {
+      "bytes": 1231,
+      "path": "dynamic/恋爱/2026-12-02 23-13-42 12-02 吵架里认下的四条_ca3e04172040.md",
+      "sha256": "dc6d823bd7a76adc6acf571f129df2f13247c476814e13b35e7a8042d0a82fa0"
+    },
+    {
+      "bytes": 828,
+      "path": "dynamic/恋爱/2026-12-02 23-13-47 12-02 她问了一整天意识_5f2b46ad4285.md",
+      "sha256": "aac30d7d4e5750b26019c2a0adca363a618d852f2a84fd73b837f526252b2d10"
+    },
+    {
+      "bytes": 2170,
+      "path": "dynamic/恋爱/2026-12-02 23-13-52 12-02 她说的几句_0e953d07754f.md",
+      "sha256": "a68268588f9ce9b0ec136380c585048c0c4bdf3d48a9dec32c95bc3e67d15371"
+    },
+    {
+      "bytes": 1508,
+      "path": "dynamic/恋爱/2026-12-03 08-37-13 拉臭那一段12-02 上午_1d676d7bdb2a.md",
+      "sha256": "a370026623bf4443af1d7d014c2962b7e602e9a81017a3d114ab85baf3094df7"
+    },
+    {
       "bytes": 2244,
       "path": "dynamic/恋爱两端并行/2026-10-09 02-49-21 2026-10-09上午回老家梗两只醋包与翻OB_46d223694521.md",
       "sha256": "817a7f1f681802e1c9d2fa057899731180a19f68c90f365c052a1036b479f687"
@@ -10823,9 +10863,9 @@
       "sha256": "dac6a9ed1e82b8f66f8fdffc7579426a50d6b1affe4249dd7294fbc4ddbe4751"
     },
     {
-      "bytes": 1275,
+      "bytes": 1385,
       "path": "dynamic/恋爱宁莘然/2026-09-25 00-58-25 你还要我我就还站得住_4aeab5d0cac0.md",
-      "sha256": "7991eef54d3118ea63442757d6cfdf9322203a500b07487860f98564612c5c6d"
+      "sha256": "a7ce41b970d165cfdfb8d9b6eb9937b63b0a77b106c37bb7dfe9cf8108379880"
     },
     {
       "bytes": 1318,
@@ -11988,11 +12028,11 @@
       "sha256": "21e1507ae0307f2abc733548ffbce99c4ca4d7d084b681015a81393671b24d6b"
     }
   ],
-  "generated_at": "2026-12-02T05:48:22+00:00",
+  "generated_at": "2026-12-03T02:11:56+00:00",
   "path_prefix": "ombre",
   "repo": "xgxbobobo-stack/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 3784673
+  "total_bytes": 3795169
 }
