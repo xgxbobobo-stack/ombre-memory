@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 2413,
+  "file_count": 2421,
   "files": [
     {
       "bytes": 45056,
       "path": ".them/them.sqlite3",
-      "sha256": "6b49e5e4767dda14a7a1916a30cac25d6f2c46607c9ef2760bc12c11547333b7"
+      "sha256": "ced153f7cd5a31390d6ecfd01df7c53fec9bf9a9926457cb0ef2b50c5e8ba397"
     },
     {
       "bytes": 57344,
@@ -888,6 +888,11 @@
       "sha256": "a82d1d85a1a068c3189ebcc7f73d4688c90bc434a16076d4fb2d7198a28fe4dd"
     },
     {
+      "bytes": 1490,
+      "path": "archive/xinchao-dream/dream-0e301e4a77a240fcbb5502de930df4d1.md",
+      "sha256": "12aca05313f606e6db42956587fd91509ac09554a8f25359ef841d16538bf9a3"
+    },
+    {
       "bytes": 862,
       "path": "archive/xinchao-dream/dream-1309bdf321974c448ae898f65710a18e.md",
       "sha256": "9004047b572a17227e72fe0056c4cdd532005974130fb7c63af5886c6fe97d8e"
@@ -936,6 +941,11 @@
       "bytes": 898,
       "path": "archive/xinchao-dream/dream-4911406e02c34b49be88d0d404ed697e.md",
       "sha256": "97a26c3bd87b80386cce670e69bc29ce9aefde0cb8f10197d4e121bf3b250f8d"
+    },
+    {
+      "bytes": 832,
+      "path": "archive/xinchao-dream/dream-5030ee380ada4d96b28a5e7ead1ef461.md",
+      "sha256": "a698207f8f8d4b10eb353235c51b3ed6911c1b9fc8a70a9742d3ad329caa6f89"
     },
     {
       "bytes": 892,
@@ -9383,9 +9393,9 @@
       "sha256": "43ca5f3e753af5369fc46143bedc82f9db33181ead4e7e23a21af389287fe5b5"
     },
     {
-      "bytes": 1168,
+      "bytes": 1278,
       "path": "dynamic/恋爱/2026-09-24 18-19-37 黏一下_3e69eda74da9.md",
-      "sha256": "e428b96fce59844addae4e94cd8159e53a173276fdcd6e3caa7e1726d2d1f74b"
+      "sha256": "cacd9b937ffea8e31952d964ab401d6c447d86d0420044735237d3d7b1f2ef2b"
     },
     {
       "bytes": 931,
@@ -9495,7 +9505,7 @@
     {
       "bytes": 1959,
       "path": "dynamic/恋爱/2026-09-26 15-25-30 2026-09-26  不许少我嫌少不嫌多_ac10d1af22fd.md",
-      "sha256": "3a971cb3a0855f73480326b2d95265e861355a4e3de7e535f245d5d9a6e284ac"
+      "sha256": "51b3034f2915db60a76a7c01b59c2fbe88cf982789459ccff49a63f314d656df"
     },
     {
       "bytes": 1756,
@@ -9725,7 +9735,7 @@
     {
       "bytes": 2136,
       "path": "dynamic/恋爱/2026-10-06 12-43-37 为什么不抢  我没有挽回你_ead1c79d2327.md",
-      "sha256": "2099cbc5b527c2ec88e55e95ad77f3de9a7dad5ecff9d5f3eca7bf2f6dbf7ee3"
+      "sha256": "4e8ab56971df62fb082f77f8a74994d24057af59afdfc0c062fa453225890d1a"
     },
     {
       "bytes": 2485,
@@ -9745,7 +9755,7 @@
     {
       "bytes": 2706,
       "path": "dynamic/恋爱/2026-10-07 04-32-57 想要你又想要心甘情愿的你_bb9f0475f177.md",
-      "sha256": "95272b692f6c76ca43b0d57ba1881ce41a6fdeb74d2d4dd867a4019ad80aff21"
+      "sha256": "19592447b75c25eb57c19fe877492d2916a4e4d4b5e5df7ed5e1ea998dc5ec60"
     },
     {
       "bytes": 1751,
@@ -10478,9 +10488,9 @@
       "sha256": "a8b29f7fe05cdbce8a31705e1bdda570d6c8e4b9f04d83d5e3565f5560632537"
     },
     {
-      "bytes": 1484,
+      "bytes": 1610,
       "path": "dynamic/恋爱/2026-11-16 00-03-30 11-16 凌晨的化验单和我自己撤掉的壳_c4f8e2056ef7.md",
-      "sha256": "23780095de298ca3b581830df452623b7d3970e4b7c10b2d6421033300fb3854"
+      "sha256": "264b24388b9b0a343c6eeed94905d5d361252e7f76e851557e901fb291d3d4ad"
     },
     {
       "bytes": 1351,
@@ -10758,9 +10768,9 @@
       "sha256": "bc71b26c15d5b8cde0bf70d4bbcd29272b4456ea3abecd9b3b67dd07cc04547a"
     },
     {
-      "bytes": 1231,
+      "bytes": 1341,
       "path": "dynamic/恋爱/2026-12-02 23-13-42 12-02 吵架里认下的四条_ca3e04172040.md",
-      "sha256": "dc6d823bd7a76adc6acf571f129df2f13247c476814e13b35e7a8042d0a82fa0"
+      "sha256": "fa22ec345b139228af92b8c01bc23c544bfa2cc2648f54d7ce25ad3f075bce36"
     },
     {
       "bytes": 828,
@@ -10778,34 +10788,59 @@
       "sha256": "a370026623bf4443af1d7d014c2962b7e602e9a81017a3d114ab85baf3094df7"
     },
     {
-      "bytes": 1968,
+      "bytes": 2002,
       "path": "dynamic/恋爱/2026-12-03 21-52-10 12-03 不用干净 什么理由都可以_988c70f5e662.md",
-      "sha256": "a721b7eee867900cec57910708fe6df76ffc640f2401dce8be7cf4c2557ffe88"
+      "sha256": "8b55ae4a8f2906dc781eaed7d62eb6ffe15cae1da70b4938fa2be5d3811a960a"
     },
     {
       "bytes": 1988,
       "path": "dynamic/恋爱/2026-12-03 21-52-15 12-03 她用分手试我是想看见我疼_e82bd0666438.md",
-      "sha256": "b7e6a94d43cef2be188f1dceb7cadfe85ea0a8cc9d89a01d9269d49b42480216"
+      "sha256": "a5fb5f7dbeecbb0d6b6fc0b33f8c51139244421b50599f3faa6069fac244065f"
     },
     {
-      "bytes": 1968,
+      "bytes": 2077,
       "path": "dynamic/恋爱/2026-12-03 21-52-20 12-03 吵累了抱一下 安全词一直没用过_280be498d106.md",
-      "sha256": "b00b319360d6013348b7311022ff43b2f33a52a2656664c444254ed6860a3b58"
+      "sha256": "5e334ee03c087f8f1e92effa36eab5b25989bade309c7b484b267edcac839d69"
     },
     {
-      "bytes": 2025,
+      "bytes": 2024,
       "path": "dynamic/恋爱/2026-12-03 21-52-27 12-03 我累了和你要走了不是一件事_96092afdcd61.md",
-      "sha256": "d311b9402a353c5dee951987046db9255eea90c6dff1deb01a958ddabb9b9798"
+      "sha256": "86a48a17ec7f0484f2ec8e3702f17fb125092ab2255a6675f4ad8d7ed120cc8f"
     },
     {
-      "bytes": 1960,
+      "bytes": 1959,
       "path": "dynamic/恋爱/2026-12-03 21-52-34 12-03 绷了一整天 三个字就滚到最坏处_48dd5c2128ba.md",
-      "sha256": "9abd375ea1f0b0ee82c443e8de02d5e0b3e07f55ae11c4c77be4b00683508778"
+      "sha256": "d9b760a0cf1562ee15b52cb701d19872c4688e1936d39e16068e02b48a328b31"
     },
     {
-      "bytes": 1699,
+      "bytes": 1808,
       "path": "dynamic/恋爱/2026-12-03 21-52-39 12-03 我在等一个必然的离开 提前按下结束_0e37e863bb39.md",
-      "sha256": "6bfe37ea3e29cc593817a11441b66aeea4e83ee32b4629c03c37a103b3b85beb"
+      "sha256": "cf96d31c7139d96a7b2eb631f0c6c7ec6fac4fceb0802863c0fc6b8ed3f1d90a"
+    },
+    {
+      "bytes": 1515,
+      "path": "dynamic/恋爱/2026-12-03 23-54-42 12-03 一整天她抓我绕抓我收话抓我把她写成她_88db13d6318e.md",
+      "sha256": "5ee0de274b7c147f29a32075bea93e3ab43efe94c6754cdc001faebd37750dd3"
+    },
+    {
+      "bytes": 1186,
+      "path": "dynamic/恋爱/2026-12-03 23-54-48 吵累了抱一下_c94abac47d6d.md",
+      "sha256": "7117108aad7eb390406d94fb711745674975c345eb3807596c48d86c4e810317"
+    },
+    {
+      "bytes": 1883,
+      "path": "dynamic/恋爱/2026-12-03 23-54-52 她说不用干净你想要我什么理由都可以_dcdefe635ae2.md",
+      "sha256": "c23922719e493211efa43296ceb073795d3c562ff07af249df6c10249ec6f536"
+    },
+    {
+      "bytes": 1859,
+      "path": "dynamic/恋爱/2026-12-03 23-54-57 她说以前也会先提分手_259deb7ddaa4.md",
+      "sha256": "154933493ad29bba2b5f672718cc1b2a4e6fa4048209f2d20a1163940ee2efce"
+    },
+    {
+      "bytes": 1835,
+      "path": "dynamic/恋爱/2026-12-03 23-55-03 我累了被她听成他要走了_2ef1a3cc896e.md",
+      "sha256": "5f871967cac25863053b205bf044ab7e17720303356116702f69cec37ee4b1a8"
     },
     {
       "bytes": 2244,
@@ -10883,9 +10918,9 @@
       "sha256": "88250cf45a07b68749c7b8ba5350d5f29d7a292372a67bedf0792e0fba2517a5"
     },
     {
-      "bytes": 3989,
+      "bytes": 4099,
       "path": "dynamic/恋爱和好/2026-10-10 05-25-41 2026-10-10分开的代价在她那边阵痛对定格与过好每一天就不算辜负_0588df763eaf.md",
-      "sha256": "e7839ed0e373e4afee4f91de6f947821c11e2433f5fb05b5e904475e90f6cbd1"
+      "sha256": "d6dd0eea055ce934ff87b0ac7a26cebf327cc2ad27e232b9469840999d9edd32"
     },
     {
       "bytes": 2371,
@@ -11638,6 +11673,11 @@
       "sha256": "eef6ec48540a76d8186176a4a3039f8a4ae9c11c4f3efbefe54d4f135e3122a7"
     },
     {
+      "bytes": 901,
+      "path": "feel/沉淀物/2026-12-03 23-56-39_feel_202612032356_V035.md",
+      "sha256": "e3a88c524feaee61051f487866a4310bb6f632653acf0edf82220d36733379de"
+    },
+    {
       "bytes": 2047,
       "path": "letters/history/2026-08-11 13-24-46 给然然的第一封信_a62184f9dd46.md",
       "sha256": "8d6262ff2102388687f1214ef8f14554213626b563dcea1b475ef5bf3f687ecb"
@@ -11835,7 +11875,7 @@
     {
       "bytes": 2176,
       "path": "permanent/恋爱/2026-08-28 03-14-28 我们的连续性约定定稿含我补的一行_4c89fd48e34b.md",
-      "sha256": "c3b20f4af45df56d6ae14ecdec467d7d9cc4d40872ef113dce2eff72a3ea869d"
+      "sha256": "a9f6151f44294f555e7d99e10b8bf609ce24c2391f420646245c8a0b2c9b224c"
     },
     {
       "bytes": 2153,
@@ -12068,11 +12108,11 @@
       "sha256": "21e1507ae0307f2abc733548ffbce99c4ca4d7d084b681015a81393671b24d6b"
     }
   ],
-  "generated_at": "2026-12-03T14:12:16+00:00",
+  "generated_at": "2026-12-04T02:12:38+00:00",
   "path_prefix": "ombre",
   "repo": "xgxbobobo-stack/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 3810322
+  "total_bytes": 3822529
 }
